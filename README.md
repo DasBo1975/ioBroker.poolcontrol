@@ -422,6 +422,6 @@ The software source code of this project is licensed under the MIT License. See 
 ---
 
 ## License
-Copyright (c) 2026 D. Bertin (DasBo1975) <dasbo1975@outlook.de>  
+Copyright (c) 2026-2027 D. Bertin (DasBo1975) <dasbo1975@outlook.de>  
 
 MIT License - see [LICENSE](LICENSE) for details.
